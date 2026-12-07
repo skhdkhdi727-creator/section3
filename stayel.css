@@ -1,0 +1,31 @@
+.hero{
+    background-color: blue;
+}
+.carousel-item{
+    background-image:linear-gradient(to left,red,blue);
+    height: 500px;
+    color: white;
+
+}
+.hex{
+width: 80px;
+height: 90px;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+font-size: 32px;
+font-weight: 800;
+color: #fff;
+}
+.hex-h{
+    background-color: firebrick;
+}
+.hex-u{
+    background-color: rgb(65, 34, 178);
+}
+.hex-g{
+    background-color: rgb(34, 178, 46);
+}
+.hex-o{
+    background-color: rgb(178, 168, 34);
+}
